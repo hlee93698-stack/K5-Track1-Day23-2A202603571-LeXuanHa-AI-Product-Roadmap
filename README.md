@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Lê Xuân Hạ
+- Mã học viên: 2A202603571
+- Lớp: AI20K-K5-L3A-Track 1
+- Nhóm: làm một mình
+- Thành viên nhóm: Lê Xuân Hạ
+- Repo làm chung của nhóm: làm một mình
+- Sản phẩm AI của nhóm: Dịch vụ AI đọc và hạch toán hóa đơn đầu vào cho doanh nghiệp nhỏ, hộ kinh doanh: khách chụp ảnh hoặc gửi PDF hóa đơn, AI điền sẵn các trường và đề xuất tài khoản hạch toán, kế toán viên của đội duyệt trước khi ghi vào sổ của khách.
 
 | Nhiệm vụ | File |
 |---|---|
